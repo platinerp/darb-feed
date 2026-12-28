@@ -1,9 +1,9 @@
 {
- "content": "DARBVER|2.8",
+ "content": "DARBVER|2.9",
  "attachments": [
   {
-   "filename": "Darb-2.8-841426ea2785c819302a2c6c6a0d6f69d1e4242314a22eb3eba18f7b0d9920f1.dll",
-   "url": "https://raw.githubusercontent.com/platinerp/darb-feed/main/files/Darb-2.8-841426ea2785c819302a2c6c6a0d6f69d1e4242314a22eb3eba18f7b0d9920f1.dll"
+   "filename": "Darb-2.9-3e16b90020bc14520062e4290d2ac453a7287433d9153d9d7a86a548aca580ff.dll",
+   "url": "https://raw.githubusercontent.com/platinerp/darb-feed/main/files/Darb-2.9-3e16b90020bc14520062e4290d2ac453a7287433d9153d9d7a86a548aca580ff.dll"
   },
   {
    "filename": "asset-0ae6750f0d06b7577f8950f8398b910d1084a2f24935ebb18b4e5016df824c39-darb_fonts__DarbIcons.ttf",
@@ -18,8 +18,8 @@
    "url": "https://raw.githubusercontent.com/platinerp/darb-feed/main/files/asset-6882892da3e03527d5db2bbab3b48bde6ef2e878a43f522d1a4eebda90010a19-darb_fonts__Tajawal-Regular.ttf"
   },
   {
-   "filename": "sig-e5b146a453c19d488bc630a3f8c820d91733ab5d6619c8d19a83ff24dd5a82bec185312386859a55b51990fd88dfa9c65dfa8e63d26bb65b3b6849db7761f9e4.txt",
-   "url": "https://raw.githubusercontent.com/platinerp/darb-feed/main/files/sig-e5b146a453c19d488bc630a3f8c820d91733ab5d6619c8d19a83ff24dd5a82bec185312386859a55b51990fd88dfa9c65dfa8e63d26bb65b3b6849db7761f9e4.txt"
+   "filename": "sig-6731338f9b038ec7c6f5272260a7e1d738074cb619c32cbe78f1a2ce044ae3054c153747135ce3a8b6da031c8eedd0006427157027c728b7fa9ccc950edcab7c.txt",
+   "url": "https://raw.githubusercontent.com/platinerp/darb-feed/main/files/sig-6731338f9b038ec7c6f5272260a7e1d738074cb619c32cbe78f1a2ce044ae3054c153747135ce3a8b6da031c8eedd0006427157027c728b7fa9ccc950edcab7c.txt"
   }
  ]
 }
