@@ -6,3 +6,4 @@ truck=vehicle.scania.r_2016;screen=1024,1024;area=192,300,896,715
 truck=vehicle.scania.r;screen=256,256
 truck=vehicle.mercedes.actros2014;screen=256,256
 truck=vehicle.man.tgx_2020;screen=1024,512;after=1
+truck=vehicle.volvo.fh_2024;screen=1024,1024;area=0,300,768,712
