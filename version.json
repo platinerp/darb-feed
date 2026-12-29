@@ -1,9 +1,9 @@
 {
- "content": "DARBVER|3.4",
+ "content": "DARBVER|3.5",
  "attachments": [
   {
-   "filename": "Darb-3.4-59c9d1af9d2d72c40537fe8c8d2b2ff461d4b6afe9c44f215200237ec767b681.dll",
-   "url": "https://raw.githubusercontent.com/platinerp/darb-feed/main/files/Darb-3.4-59c9d1af9d2d72c40537fe8c8d2b2ff461d4b6afe9c44f215200237ec767b681.dll"
+   "filename": "Darb-3.5-001c621930edb2f9eb006975ee15d4ee4086c29ebc8fded8f9d9cc179e399799.dll",
+   "url": "https://raw.githubusercontent.com/platinerp/darb-feed/main/files/Darb-3.5-001c621930edb2f9eb006975ee15d4ee4086c29ebc8fded8f9d9cc179e399799.dll"
   },
   {
    "filename": "asset-0ae6750f0d06b7577f8950f8398b910d1084a2f24935ebb18b4e5016df824c39-darb_fonts__DarbIcons.ttf",
@@ -186,8 +186,8 @@
    "url": "https://raw.githubusercontent.com/platinerp/darb-feed/main/files/asset-afaad0cff52660300d86990efcfb8057c4f907cd4f0bc363d0953761e2cadf32-darb_voice__u_turn.dv"
   },
   {
-   "filename": "sig-408cfb16093f72e9b548a5a38e9f2f8ebb91151dd4f9fb1a1cafa868f0169cd7288393ee621c0a415f27aa9d758185d05dbd87d01a4b8aa57bd75f66b4cdeaf6.txt",
-   "url": "https://raw.githubusercontent.com/platinerp/darb-feed/main/files/sig-408cfb16093f72e9b548a5a38e9f2f8ebb91151dd4f9fb1a1cafa868f0169cd7288393ee621c0a415f27aa9d758185d05dbd87d01a4b8aa57bd75f66b4cdeaf6.txt"
+   "filename": "sig-52f279863449decbcadb08917b7dcb39488c5a235ce0ab297ec50895be636cabbd9a1a03821afe157b9d4d889108acb2e1d7331755f5f1047a0700a9ef07ecc5.txt",
+   "url": "https://raw.githubusercontent.com/platinerp/darb-feed/main/files/sig-52f279863449decbcadb08917b7dcb39488c5a235ce0ab297ec50895be636cabbd9a1a03821afe157b9d4d889108acb2e1d7331755f5f1047a0700a9ef07ecc5.txt"
   }
  ]
 }
