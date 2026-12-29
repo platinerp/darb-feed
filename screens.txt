@@ -1,9 +1,30 @@
-# Darb: the cab screen of each truck (R3D only). Darb reads this when it starts.
-# truck=<id>;screen=<w>,<h>;area=x0,y0,x1,y1;after=n
-# area: the part of the picture that is the middle screen (when the game draws two screens in one picture)
-truck=vehicle.scania.s_2016;screen=1024,1024;area=192,300,896,715
-truck=vehicle.scania.r_2016;screen=1024,1024;area=192,300,896,715
-truck=vehicle.scania.r;screen=256,256
-truck=vehicle.mercedes.actros2014;screen=256,256
+# Darb: the cab screen of each truck (Darb reads this at start).
+#   truck=<id>;screen=<w>,<h>[;area=x0,y0,x1,y1][;after=n]
+# From the game files (each cab's gps_path layout, the part of bare_map it shows); hand-checked lines kept.
+# A truck with two kinds of cab has two lines; the last one is what Darb 3.3 and older use.
+truck=vehicle.daf.2021;screen=1024,1024;area=128,327,896,662
+truck=vehicle.daf.xd;screen=1024,1024;area=128,327,896,662
+truck=vehicle.daf.xf;screen=256,256
+truck=vehicle.daf.xf_electric;screen=1024,1024;area=128,327,896,662
+truck=vehicle.daf.xf_euro6;screen=256,256
+truck=vehicle.iveco.hiway;screen=256,256
+truck=vehicle.iveco.stralis;screen=256,256
+truck=vehicle.iveco.sway;screen=1024,1024;area=26,343,794,682
+truck=vehicle.man.tgx;screen=256,256
 truck=vehicle.man.tgx_2020;screen=1024,512;after=1
+truck=vehicle.man.tgx_euro6;screen=256,256
+truck=vehicle.mercedes.actros2014;screen=256,256
+truck=vehicle.renault.etech_t;screen=1024,1024;area=128,264,896,760
+truck=vehicle.renault.t;screen=256,256
+truck=vehicle.renault.t;screen=1024,1024;area=128,234,896,729
+truck=vehicle.scania.r;screen=256,256
+truck=vehicle.scania.r_2016;screen=256,256
+truck=vehicle.scania.r_2016;screen=1024,1024;area=192,300,896,715
+truck=vehicle.scania.s_2016;screen=256,256
+truck=vehicle.scania.s_2016;screen=1024,1024;area=192,300,896,715
+truck=vehicle.scania.s_2024e;screen=256,256
+truck=vehicle.scania.streamline;screen=256,256
+truck=vehicle.volvo.fh16;screen=256,256
+truck=vehicle.volvo.fh16_2012;screen=256,256
+truck=vehicle.volvo.fh_2021;screen=1024,1024;area=92,264,932,760
 truck=vehicle.volvo.fh_2024;screen=1024,1024;area=0,300,768,712
