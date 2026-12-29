@@ -1,13 +1,29 @@
 {
- "content": "DARBVER|3.3",
+ "content": "DARBVER|3.4",
  "attachments": [
   {
-   "filename": "Darb-3.3-53c769dbbd5d611f6fd41e87c08816afac32ffd7bb6cd21b6f6eb33e88b2f473.dll",
-   "url": "https://raw.githubusercontent.com/platinerp/darb-feed/main/files/Darb-3.3-53c769dbbd5d611f6fd41e87c08816afac32ffd7bb6cd21b6f6eb33e88b2f473.dll"
+   "filename": "Darb-3.4-59c9d1af9d2d72c40537fe8c8d2b2ff461d4b6afe9c44f215200237ec767b681.dll",
+   "url": "https://raw.githubusercontent.com/platinerp/darb-feed/main/files/Darb-3.4-59c9d1af9d2d72c40537fe8c8d2b2ff461d4b6afe9c44f215200237ec767b681.dll"
   },
   {
    "filename": "asset-0ae6750f0d06b7577f8950f8398b910d1084a2f24935ebb18b4e5016df824c39-darb_fonts__DarbIcons.ttf",
    "url": "https://raw.githubusercontent.com/platinerp/darb-feed/main/files/asset-0ae6750f0d06b7577f8950f8398b910d1084a2f24935ebb18b4e5016df824c39-darb_fonts__DarbIcons.ttf"
+  },
+  {
+   "filename": "asset-691e0c891a38637ae6bbdb69700f8042cb0724a137bee615068ffdb92244f61f-darb_fonts__IBMPlexSansArabic-Bold.ttf",
+   "url": "https://raw.githubusercontent.com/platinerp/darb-feed/main/files/asset-691e0c891a38637ae6bbdb69700f8042cb0724a137bee615068ffdb92244f61f-darb_fonts__IBMPlexSansArabic-Bold.ttf"
+  },
+  {
+   "filename": "asset-b8363ab9f733dfa4f8e96b8b2102c24b5cf4110fb96d1d3d9a9412f6fb49cf74-darb_fonts__IBMPlexSansArabic-Medium.ttf",
+   "url": "https://raw.githubusercontent.com/platinerp/darb-feed/main/files/asset-b8363ab9f733dfa4f8e96b8b2102c24b5cf4110fb96d1d3d9a9412f6fb49cf74-darb_fonts__IBMPlexSansArabic-Medium.ttf"
+  },
+  {
+   "filename": "asset-7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da-darb_fonts__IBMPlexSansArabic-OFL.txt",
+   "url": "https://raw.githubusercontent.com/platinerp/darb-feed/main/files/asset-7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da-darb_fonts__IBMPlexSansArabic-OFL.txt"
+  },
+  {
+   "filename": "asset-597bd5502e5997be4414e4c9c88834b30ff3784250c84f20bce2b20e53ebd467-darb_fonts__IBMPlexSansArabic-SemiBold.ttf",
+   "url": "https://raw.githubusercontent.com/platinerp/darb-feed/main/files/asset-597bd5502e5997be4414e4c9c88834b30ff3784250c84f20bce2b20e53ebd467-darb_fonts__IBMPlexSansArabic-SemiBold.ttf"
   },
   {
    "filename": "asset-0342ab6b74b6bd1b4b5bf7beda45a9734a2b3147a31e8a3a45b6a3417a52d9d7-darb_fonts__Tajawal-Bold.ttf",
@@ -18,8 +34,160 @@
    "url": "https://raw.githubusercontent.com/platinerp/darb-feed/main/files/asset-6882892da3e03527d5db2bbab3b48bde6ef2e878a43f522d1a4eebda90010a19-darb_fonts__Tajawal-Regular.ttf"
   },
   {
-   "filename": "sig-029082b861614cec3194a18d46597c8e44c22b09aa2f9dfa657238f9ec62745a4019428245cdb83f405796f5663cdb93ba7a3c975a28d896819f2735fbeb3ab6.txt",
-   "url": "https://raw.githubusercontent.com/platinerp/darb-feed/main/files/sig-029082b861614cec3194a18d46597c8e44c22b09aa2f9dfa657238f9ec62745a4019428245cdb83f405796f5663cdb93ba7a3c975a28d896819f2735fbeb3ab6.txt"
+   "filename": "asset-a5d53bee6499e41c74eb8375d85f2bb4bfabe367acdee65866f52961e60dfb59-darb_voice__and_then_exit_left.dv",
+   "url": "https://raw.githubusercontent.com/platinerp/darb-feed/main/files/asset-a5d53bee6499e41c74eb8375d85f2bb4bfabe367acdee65866f52961e60dfb59-darb_voice__and_then_exit_left.dv"
+  },
+  {
+   "filename": "asset-cec71d7c59efc4f86f1bface6406226d5a18748df0f8aaaae96a6ad8745553ff-darb_voice__and_then_exit_right.dv",
+   "url": "https://raw.githubusercontent.com/platinerp/darb-feed/main/files/asset-cec71d7c59efc4f86f1bface6406226d5a18748df0f8aaaae96a6ad8745553ff-darb_voice__and_then_exit_right.dv"
+  },
+  {
+   "filename": "asset-48a8fce8b6717a58fa308ce446a51f358131397e277331d607f5e0c89dfcae14-darb_voice__and_then_go_straight.dv",
+   "url": "https://raw.githubusercontent.com/platinerp/darb-feed/main/files/asset-48a8fce8b6717a58fa308ce446a51f358131397e277331d607f5e0c89dfcae14-darb_voice__and_then_go_straight.dv"
+  },
+  {
+   "filename": "asset-8b5c91b85391a0e9fc768980fbdad2c9d8fc09d7be4918c2a1cab841283e7032-darb_voice__and_then_keep_left.dv",
+   "url": "https://raw.githubusercontent.com/platinerp/darb-feed/main/files/asset-8b5c91b85391a0e9fc768980fbdad2c9d8fc09d7be4918c2a1cab841283e7032-darb_voice__and_then_keep_left.dv"
+  },
+  {
+   "filename": "asset-ecdf028cd95e66c973740c9af71f2d17ad3b163846d0c96ed1a35b5dfa7d3e7b-darb_voice__and_then_keep_right.dv",
+   "url": "https://raw.githubusercontent.com/platinerp/darb-feed/main/files/asset-ecdf028cd95e66c973740c9af71f2d17ad3b163846d0c96ed1a35b5dfa7d3e7b-darb_voice__and_then_keep_right.dv"
+  },
+  {
+   "filename": "asset-aa43d3a8948b5bca95130ec90a67f8c3a75a78326b240ca6de73d6b83765eb01-darb_voice__and_then_turn_left.dv",
+   "url": "https://raw.githubusercontent.com/platinerp/darb-feed/main/files/asset-aa43d3a8948b5bca95130ec90a67f8c3a75a78326b240ca6de73d6b83765eb01-darb_voice__and_then_turn_left.dv"
+  },
+  {
+   "filename": "asset-91a9d78dff29d2c1a61267b72d58c11d93a4dffb6e465fe489a8e7f4b047da25-darb_voice__and_then_turn_right.dv",
+   "url": "https://raw.githubusercontent.com/platinerp/darb-feed/main/files/asset-91a9d78dff29d2c1a61267b72d58c11d93a4dffb6e465fe489a8e7f4b047da25-darb_voice__and_then_turn_right.dv"
+  },
+  {
+   "filename": "asset-be0a97323aac144e0b0dddbded7039eeb1255df01045280f44ce71cffa152690-darb_voice__compound_exit_left.dv",
+   "url": "https://raw.githubusercontent.com/platinerp/darb-feed/main/files/asset-be0a97323aac144e0b0dddbded7039eeb1255df01045280f44ce71cffa152690-darb_voice__compound_exit_left.dv"
+  },
+  {
+   "filename": "asset-d40a4dd5f2dca47958c4eaf6520952747ab0a584baf8961af80257c89b57a2e9-darb_voice__compound_exit_right.dv",
+   "url": "https://raw.githubusercontent.com/platinerp/darb-feed/main/files/asset-d40a4dd5f2dca47958c4eaf6520952747ab0a584baf8961af80257c89b57a2e9-darb_voice__compound_exit_right.dv"
+  },
+  {
+   "filename": "asset-1b87d9fc0662e58b79be77e55ffc4f424475a1fb03fb3e284b510d7867f49e86-darb_voice__compound_go_straight.dv",
+   "url": "https://raw.githubusercontent.com/platinerp/darb-feed/main/files/asset-1b87d9fc0662e58b79be77e55ffc4f424475a1fb03fb3e284b510d7867f49e86-darb_voice__compound_go_straight.dv"
+  },
+  {
+   "filename": "asset-896f0b99f1bc862f606a796936572de52cece833a86ddedad857f7c618223cc7-darb_voice__compound_keep_left.dv",
+   "url": "https://raw.githubusercontent.com/platinerp/darb-feed/main/files/asset-896f0b99f1bc862f606a796936572de52cece833a86ddedad857f7c618223cc7-darb_voice__compound_keep_left.dv"
+  },
+  {
+   "filename": "asset-4b054ed780f0a71eabd43201a35eb8fdada10868a1af4ee178760fc78b647763-darb_voice__compound_keep_right.dv",
+   "url": "https://raw.githubusercontent.com/platinerp/darb-feed/main/files/asset-4b054ed780f0a71eabd43201a35eb8fdada10868a1af4ee178760fc78b647763-darb_voice__compound_keep_right.dv"
+  },
+  {
+   "filename": "asset-6492606c6d48e05a8c62bccd0ca7363bfb65ee4ce1d2aae208a2eee5f810c133-darb_voice__compound_turn_left.dv",
+   "url": "https://raw.githubusercontent.com/platinerp/darb-feed/main/files/asset-6492606c6d48e05a8c62bccd0ca7363bfb65ee4ce1d2aae208a2eee5f810c133-darb_voice__compound_turn_left.dv"
+  },
+  {
+   "filename": "asset-a602a61247e5860ccfd27ba06e0d84defd5c17e3e970f824c9cd96885702b177-darb_voice__compound_turn_right.dv",
+   "url": "https://raw.githubusercontent.com/platinerp/darb-feed/main/files/asset-a602a61247e5860ccfd27ba06e0d84defd5c17e3e970f824c9cd96885702b177-darb_voice__compound_turn_right.dv"
+  },
+  {
+   "filename": "asset-9afcb3a001f9da4fca424fcc54d6a54d5e4fd5059396aa3f52903a4d68ae21af-darb_voice__exit_left.dv",
+   "url": "https://raw.githubusercontent.com/platinerp/darb-feed/main/files/asset-9afcb3a001f9da4fca424fcc54d6a54d5e4fd5059396aa3f52903a4d68ae21af-darb_voice__exit_left.dv"
+  },
+  {
+   "filename": "asset-0f7d3fb2ca527f6bbfca5140b61b1fdf9a33727856c4860b57b37d75cdc3dd62-darb_voice__exit_now.dv",
+   "url": "https://raw.githubusercontent.com/platinerp/darb-feed/main/files/asset-0f7d3fb2ca527f6bbfca5140b61b1fdf9a33727856c4860b57b37d75cdc3dd62-darb_voice__exit_now.dv"
+  },
+  {
+   "filename": "asset-50bdfa29e442a0ca8993fd45162506c0a833490fa2ad85ad18a608c54fae33bb-darb_voice__exit_right.dv",
+   "url": "https://raw.githubusercontent.com/platinerp/darb-feed/main/files/asset-50bdfa29e442a0ca8993fd45162506c0a833490fa2ad85ad18a608c54fae33bb-darb_voice__exit_right.dv"
+  },
+  {
+   "filename": "asset-ce764448cdfb005ceb0edd024e0523a048884d3e2eba902e6d0a6f502a0621af-darb_voice__finish.dv",
+   "url": "https://raw.githubusercontent.com/platinerp/darb-feed/main/files/asset-ce764448cdfb005ceb0edd024e0523a048884d3e2eba902e6d0a6f502a0621af-darb_voice__finish.dv"
+  },
+  {
+   "filename": "asset-844e210c5e974423cc3e5070c30774ccf249d13f0042f7bcd3a0eaac438d3284-darb_voice__go_straight.dv",
+   "url": "https://raw.githubusercontent.com/platinerp/darb-feed/main/files/asset-844e210c5e974423cc3e5070c30774ccf249d13f0042f7bcd3a0eaac438d3284-darb_voice__go_straight.dv"
+  },
+  {
+   "filename": "asset-e756427deb949192fb28bb1fc7ec410c4615d77207eb4263ec8eb27029c69426-darb_voice__keep_left.dv",
+   "url": "https://raw.githubusercontent.com/platinerp/darb-feed/main/files/asset-e756427deb949192fb28bb1fc7ec410c4615d77207eb4263ec8eb27029c69426-darb_voice__keep_left.dv"
+  },
+  {
+   "filename": "asset-2794cc08a34371170a5bdd5c88debb631367fe8b552345fa542831cf934511b1-darb_voice__keep_right.dv",
+   "url": "https://raw.githubusercontent.com/platinerp/darb-feed/main/files/asset-2794cc08a34371170a5bdd5c88debb631367fe8b552345fa542831cf934511b1-darb_voice__keep_right.dv"
+  },
+  {
+   "filename": "asset-5ca68c59858868f142f73340c9bea367c843c5235881f6963d90ef9264e4086d-darb_voice__prepare_exit_left.dv",
+   "url": "https://raw.githubusercontent.com/platinerp/darb-feed/main/files/asset-5ca68c59858868f142f73340c9bea367c843c5235881f6963d90ef9264e4086d-darb_voice__prepare_exit_left.dv"
+  },
+  {
+   "filename": "asset-f0a162d60c38e8554f47c257e3b7cb7b8fd07120470a3b2d8fa41fdb3418c561-darb_voice__prepare_exit_right.dv",
+   "url": "https://raw.githubusercontent.com/platinerp/darb-feed/main/files/asset-f0a162d60c38e8554f47c257e3b7cb7b8fd07120470a3b2d8fa41fdb3418c561-darb_voice__prepare_exit_right.dv"
+  },
+  {
+   "filename": "asset-99505dc1fa7e4d2c5050a07056690b602c31b4268b489d1108ed314375fb52ea-darb_voice__prepare_turn_left.dv",
+   "url": "https://raw.githubusercontent.com/platinerp/darb-feed/main/files/asset-99505dc1fa7e4d2c5050a07056690b602c31b4268b489d1108ed314375fb52ea-darb_voice__prepare_turn_left.dv"
+  },
+  {
+   "filename": "asset-0ac104b2e0e9b9d36195700c2589b99729326fa5cb0a640712610bcdeb16e3c5-darb_voice__prepare_turn_right.dv",
+   "url": "https://raw.githubusercontent.com/platinerp/darb-feed/main/files/asset-0ac104b2e0e9b9d36195700c2589b99729326fa5cb0a640712610bcdeb16e3c5-darb_voice__prepare_turn_right.dv"
+  },
+  {
+   "filename": "asset-4a11ad6d6e308451f2e48974225fb8cc7df0512a6681a7f82292783bda2791a5-darb_voice__recomputing.dv",
+   "url": "https://raw.githubusercontent.com/platinerp/darb-feed/main/files/asset-4a11ad6d6e308451f2e48974225fb8cc7df0512a6681a7f82292783bda2791a5-darb_voice__recomputing.dv"
+  },
+  {
+   "filename": "asset-4a7b6d004accf4d962cda42fc31c0160eb37aefaf3d52dc0d67f59ba297904a2-darb_voice__roundabout_1.dv",
+   "url": "https://raw.githubusercontent.com/platinerp/darb-feed/main/files/asset-4a7b6d004accf4d962cda42fc31c0160eb37aefaf3d52dc0d67f59ba297904a2-darb_voice__roundabout_1.dv"
+  },
+  {
+   "filename": "asset-563c216a2b0235dd8e71ff2e55800f781a80058d8e9e90793b4a69724769594b-darb_voice__roundabout_2.dv",
+   "url": "https://raw.githubusercontent.com/platinerp/darb-feed/main/files/asset-563c216a2b0235dd8e71ff2e55800f781a80058d8e9e90793b4a69724769594b-darb_voice__roundabout_2.dv"
+  },
+  {
+   "filename": "asset-ab0005b0c039780e6b088eaf5d6906177273b9268465a3f8e43fa2aabab912c4-darb_voice__roundabout_3.dv",
+   "url": "https://raw.githubusercontent.com/platinerp/darb-feed/main/files/asset-ab0005b0c039780e6b088eaf5d6906177273b9268465a3f8e43fa2aabab912c4-darb_voice__roundabout_3.dv"
+  },
+  {
+   "filename": "asset-d4d4e6996d68d28be215cb591b0631e7d315f3f9698287a6c979767306bd7f5d-darb_voice__roundabout_4.dv",
+   "url": "https://raw.githubusercontent.com/platinerp/darb-feed/main/files/asset-d4d4e6996d68d28be215cb591b0631e7d315f3f9698287a6c979767306bd7f5d-darb_voice__roundabout_4.dv"
+  },
+  {
+   "filename": "asset-9bc9df6af8618c797f2b4f407d29a467d0044c96ba85fc9f4eaee89511929281-darb_voice__roundabout_5.dv",
+   "url": "https://raw.githubusercontent.com/platinerp/darb-feed/main/files/asset-9bc9df6af8618c797f2b4f407d29a467d0044c96ba85fc9f4eaee89511929281-darb_voice__roundabout_5.dv"
+  },
+  {
+   "filename": "asset-100260ff76d06150e74bef00a3091613d9ad801a28d03ca815e9f4ffb15fd65f-darb_voice__roundabout_6.dv",
+   "url": "https://raw.githubusercontent.com/platinerp/darb-feed/main/files/asset-100260ff76d06150e74bef00a3091613d9ad801a28d03ca815e9f4ffb15fd65f-darb_voice__roundabout_6.dv"
+  },
+  {
+   "filename": "asset-206636d9e66c47b6e675c738d4685589c629a49536f619296270a77070fb3ed5-darb_voice__speed_signal.dv",
+   "url": "https://raw.githubusercontent.com/platinerp/darb-feed/main/files/asset-206636d9e66c47b6e675c738d4685589c629a49536f619296270a77070fb3ed5-darb_voice__speed_signal.dv"
+  },
+  {
+   "filename": "asset-a234f44bd98c57b4a55e6123823792d6759d88067aa8a9756404dd4b58b5b3d7-darb_voice__speed_warning.dv",
+   "url": "https://raw.githubusercontent.com/platinerp/darb-feed/main/files/asset-a234f44bd98c57b4a55e6123823792d6759d88067aa8a9756404dd4b58b5b3d7-darb_voice__speed_warning.dv"
+  },
+  {
+   "filename": "asset-f174a548ba03e9656e5ab5b420ba63809243e44a61873bf9c1561be2a508588a-darb_voice__start.dv",
+   "url": "https://raw.githubusercontent.com/platinerp/darb-feed/main/files/asset-f174a548ba03e9656e5ab5b420ba63809243e44a61873bf9c1561be2a508588a-darb_voice__start.dv"
+  },
+  {
+   "filename": "asset-8fdd7b80227e3d3fc44d4dc0fe31054a907e764db4243e54ec72a65da071f07e-darb_voice__turn_left.dv",
+   "url": "https://raw.githubusercontent.com/platinerp/darb-feed/main/files/asset-8fdd7b80227e3d3fc44d4dc0fe31054a907e764db4243e54ec72a65da071f07e-darb_voice__turn_left.dv"
+  },
+  {
+   "filename": "asset-b402138518d8c34c1626ba78747f6802d53e6a134bd07b095d50fe6f4716e022-darb_voice__turn_right.dv",
+   "url": "https://raw.githubusercontent.com/platinerp/darb-feed/main/files/asset-b402138518d8c34c1626ba78747f6802d53e6a134bd07b095d50fe6f4716e022-darb_voice__turn_right.dv"
+  },
+  {
+   "filename": "asset-afaad0cff52660300d86990efcfb8057c4f907cd4f0bc363d0953761e2cadf32-darb_voice__u_turn.dv",
+   "url": "https://raw.githubusercontent.com/platinerp/darb-feed/main/files/asset-afaad0cff52660300d86990efcfb8057c4f907cd4f0bc363d0953761e2cadf32-darb_voice__u_turn.dv"
+  },
+  {
+   "filename": "sig-408cfb16093f72e9b548a5a38e9f2f8ebb91151dd4f9fb1a1cafa868f0169cd7288393ee621c0a415f27aa9d758185d05dbd87d01a4b8aa57bd75f66b4cdeaf6.txt",
+   "url": "https://raw.githubusercontent.com/platinerp/darb-feed/main/files/sig-408cfb16093f72e9b548a5a38e9f2f8ebb91151dd4f9fb1a1cafa868f0169cd7288393ee621c0a415f27aa9d758185d05dbd87d01a4b8aa57bd75f66b4cdeaf6.txt"
   }
  ]
 }
