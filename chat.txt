@@ -1,3 +1,5 @@
 # Darb chat settings (R3D only)
 # ban=<device code prefix>   bad=<word>
 topic=darb_db5ffd2f4db720400dbecca7d2e18d24
+# -- chat bans (the bot writes these lines) --
+# -- end of chat bans --
