@@ -1,1 +1,1 @@
-DARB1|2026-12-31|Lille|France|-26530|-2673|Innsbruck|Austria|2564|19120|897|1798794000|300
+DARB1|2027-01-01|Rostock|Germany|6595|-19459|Newcastle-upon-Tyne|United Kingdom|-39119|-38188|1220|1798880400|300
