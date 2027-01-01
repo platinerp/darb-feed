@@ -1,1 +1,1 @@
-DARB1|2027-01-01|Rostock|Germany|6595|-19459|Newcastle-upon-Tyne|United Kingdom|-39119|-38188|1220|1798880400|300
+DARB1|2027-01-01|Luxembourg|Luxembourg|-17442|4819|Liverpool|United Kingdom|-48723|-28263|1124|1798880400|300
