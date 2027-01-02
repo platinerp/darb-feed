@@ -1,1 +1,1 @@
-DARB1|2027-01-02|Dresden|Germany|11369|-1342|Saint-Alban-du-Rhone|France|-26203|29186|1195|1798966800|300
+DARB1|2027-01-02|Zurich|Switzerland|-8680|16797|Eindhoven|Netherlands|-16863|-7695|637|1798966800|300
